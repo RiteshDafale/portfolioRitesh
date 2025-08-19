@@ -1,0 +1,10 @@
+.liHover:hover {
+    border: 2px dotted violet;
+}
+
+.icon {
+    width: 35px;
+    height: 34px;
+    border-radius: 13px;
+    object-fit: cover;
+}
